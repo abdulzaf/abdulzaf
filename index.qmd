@@ -3,82 +3,34 @@ title: ""
 page-layout: article
 ---
 
-::: {#hero}
-::: {.hero-container}
+::: {.home-page}
+::: {.home-hero}
 
-::: {.hero-text}
-## Exploring the intersection of mathematical and biological structure.
+<header class="home-copy quarto-title-block">
 
-I am a PhD researcher developing computational models and open research tools that translate complex biological measurements into interpretable representations of physiology, movement, and neurological function. My work spans wearable sensing, neuroimaging, biomechanics, and dynamical systems, with applications ranging from sport-related brain injury to Parkinson's disease.
+<h1>Exploring the intersection of mathematical and biological structure.</h1>
 
-<div class="hero-buttons">
-<a class="btn-primary" href="research.qmd">Research</a>
-<a class="btn-secondary" href="projects.qmd">Projects</a>
-<a class="btn-secondary" href="cv.qmd">CV</a>
-</div>
-:::
+Much of my work has grown out of this exploration, from the study of movement and physical effort to the processes through which human function is regulated. Mathematics offers me a way to reason about these phenomena, and computation a means to put that reasoning into practice.
 
-::: {.hero-image}
-<img src="assets/zaf_ball.jpg" alt="Abdullah Zafar"/>
-:::
+<nav class="home-links" aria-label="Explore my work">
+[Research](research.qmd)
+[Projects](projects.qmd)
+[CV](cv.qmd)
+</nav>
 
-:::
-:::
+</header>
 
----
-
-## Focus Areas
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-4 .focus-item}
-### Mathematical Modeling
-Developing computational models that reveal structure and dynamics from multimodal biomedical data.
-<p class="focus-methods">Dynamical Systems · Machine Learning · IMU · GPS · HR</p>
-:::
-
-::: {.g-col-12 .g-col-md-4 .focus-item}
-### Biological Systems
-Investigating how the nervous system, physiology, and biomechanics interact across health, disease, and performance.
-<p class="focus-methods">Neuroimaging · Physiology · Biomechanics · Biomarkers</p>
-:::
-
-::: {.g-col-12 .g-col-md-4 .focus-item}
-### Translation & Software
-Building open research software and quantitative tools for scientific and clinical discovery.
-<p class="focus-methods">Python · JavaScript · Validation · Visualization</p>
+::: {.home-portrait}
+<img src="assets/zaf_ball.jpg" alt="Abdullah Zafar balancing a football on his forehead" width="280" height="280"/>
 :::
 
 :::
 
----
+::: {.home-details}
+PhD Researcher · Université de Montréal\
+Data and Machine Learning Systems Developer · University of Waterloo
 
-## Experience & Education
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-7}
-### Current Positions
-
-**PhD Researcher** | CIUSSS–NIM  
-*Modeling TBI in sport (HR, GPS, IMU, MRI).*
-
-**Data and Machine Learning Systems Developer** | Neurocognition & Mobility Lab (UWaterloo)  
-*Building reproducible data systems for academic research.*
-
-:::
-
-::: {.g-col-12 .g-col-md-5}
-### Education
-
-**PhD (in-progress)** — Biomedical Sciences  
-*Université de Montréal*
-
-**MSc** — Neuroscience  
-*University of Waterloo*
-
-**Hon. BSc** — Math & Physics  
-*University of Toronto*
+[abdullah.zafar@umontreal.ca](mailto:abdullah.zafar@umontreal.ca)
 :::
 
 :::

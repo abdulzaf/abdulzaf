@@ -3,70 +3,84 @@ title: "Curriculum Vitae"
 page-layout: article
 ---
 
-# Education & Scholarships
+# Appointments & Experience
 
-- **PhD (in-progress), Biomedical Sciences**, Université de Montréal (2025–2029)  
-  *Thesis:* Modeling the neurological sequelae of head impacts during contact sports  
-  *Awards:* NSERC CGRS-D
-
-- **MSc, Neuroscience (Vision), University of Waterloo** (2023)  
-  *Thesis:* Characterizing & modeling visual attention during motion tracking in high-performance athletes  
-  *Awards:* Lyle S. Hallman Graduate Research Scholarship, QEII-GSST
-
-- **Honours BSc, Mathematics & Physics**, University of Toronto (2021)  
-  *Thesis:* Gait distinction via hip-knee coordination: Applications of dynamical systems theory & computational topology  
-
-- **Diploma, Fitness & Health Promotion**, Centennial College (2017)
-
----
-
-# Current Appointments
-
-- **PhD Researcher** — CIUSSS–NIM Research Center\
-  *Concussion risk and severity modeling using HR, GPS, IMU, and MRI data*  
+## Current Appointments
 
 - **Data and Machine Learning Systems Developer** — Neurocognition & Mobility Lab, University of Waterloo\
-  *Architecting reproducible multimodal data pipelines, databases, and machine learning systems for neurocognitive and mobility research*
+  *Apr 2026–Present*\
+  Developing reproducible multimodal data pipelines and machine learning systems for neurocognitive and mobility research.
+
+- **Doctoral Researcher, Computational Modelling in Sport Neurotrauma** — De Beaumont Lab, Hôpital du Sacré-Coeur de Montréal\
+  *Sep 2023–Present*\
+  Modelling the neurological and physiological effects of head impacts using wearable sensors and neuroimaging.
+
+## Selected Prior Experience
+
+- **Data Analytics Coordinator, Computational Biomechanics and Digital Health** — University of Toronto\
+  *Sep 2021–Jan 2026*\
+  Developing gait-event detection, multimodal data fusion, and mobile assessment tools for clinical biomechanics.
+
+- **Lead ML Developer, Computer Vision and Sports Analytics** — Sanam Analytics\
+  *Sep 2024–Sep 2025*\
+  Developing player-tracking and performance models for soccer scouting and evaluation.
+
+- **Lead Data Scientist, Mathematical Modelling and Sports Analytics** — Sport Performance Analytics Inc.\
+  *Jul 2018–Sep 2025*\
+  Applying vector fields, hyper-networks, and computational topology to team and player dynamics, alongside software development for clubs and national teams.
+
+- **Graduate Researcher, Computational Neuroscience and Human Performance** — University of Waterloo\
+  *Sep 2021–Sep 2023*\
+  Investigating visual attention and eye movements during motion tracking in high-performance athletes.
 
 ---
 
-# Selected Prior Experience
+# Education
 
-- **Data Analytics Coordinator** — Biomedical Informatics, Analytics, and Technology Lab, University of Toronto\
-  *Gait event detection, data fusion, and mobile diagnostics in clinical biomechanics; modeling teaching discourse & 4D fMRI analysis in numerical cognition*  
-
-- **Lead Data & Sport Scientist** — Sport Performance Analytics Inc.\
-  *Quantitative modeling, performance analysis, and software development for soccer analytics; introduced flow field, hyper-network, and topological braid models to quantify team and player dynamics; collaborated with national federations*
-
----
-
-# Research Publications (selected)
-
-1. **Zafar, A.**, Martens, G., et al. *Effects of head impact exposure on in-game heart rate dynamics in Canadian varsity football athletes* (2026, JSAMS)
-2. **Zafar, A.**, Guay, S., et al. *Game-aware prediction and interpretation of heart rate dynamics in contact sports using contextually tuned linear time-invariant models* (2025, In-review: BMC Digital Health)
-3. **Zafar, A.**, Guay, S., et al. *Automated play event detection from sparse GPS American football data using recurrent neural networks* (2025, Pre-print: Research Square)  
-4. Yousefian, F., **Zafar, A.**, et al. *Peak Kinematic and Mechanical Demands According to Playing Positions in Professional Male Soccer* (2025, Research Quarterly for Exercise and Sport)  
-5. **Zafar, A.**, Guay, S., et al. *Heart Rate Dynamics and Quantifying Physical Fatigue in Canadian Football* (2024, Applied Sciences)  
-
-*(Full list available on Google Scholar)*
+- **PhD, Biomedical Sciences** — Université de Montréal\
+  In progress; expected 2029
+- **MSc, Neuroscience** — University of Waterloo, 2023
+- **Honours BSc, Mathematics & Physics** — University of Toronto, 2021
 
 ---
 
-# Projects & Software (selected)
+# Awards
 
-- [**RIME**](https://neurocog-mobility.github.io/rime/) — Open-source multimodal signal annotation, modeling, and benchmarking for Parkinson's research.
-
-- **TrakScribe** *(in-development)* — Open-source toolkit for analyzing and annotating sport GPS data.
-
-- **Athletic Barcodes & BreakAway Apps** — Computer vision and performance analytics app for talent identification, coaching, and athlete monitoring.
+- **Canada Graduate Research Scholarship – Doctoral (CGRS-D)** — Natural Sciences and Engineering Research Council of Canada (NSERC), 2026
+- **Lyle S. Hallman Graduate Research Scholarship** — University of Waterloo, 2023
+- **Queen Elizabeth II Graduate Scholarship in Science & Technology (QEII-GSST)** — Government of Ontario, 2023
 
 ---
 
-# Conference & Seminar Presentations (selected)
+# Selected Publications
 
-- **Characterizing eye movement patterns in 1v1 situations in elite futsal**, World Congress on Science and Soccer (2022)  
-- **Characterizing team movement patterns in elite football**, World Congress on Science and Soccer (2022)  
-- **Hyper-Networks for Team Selection in Professional Football**, Canadian Undergraduate Mathematics Conference (2019)  
-- **Structuring Patterns in Team Movement Using Vector Fields**, MathSport International (2019)  
+1. **Zafar, A.**, Casagrande Pinto, A. E., et al. [RIME: An open-source framework for annotating freezing of gait to bridge clinical and computational research](https://doi.org/10.1111/ejn.70780). *European Journal of Neuroscience*, 2026.
+2. **Zafar, A.**, Guay, S., et al. [Head impact exposure is associated with altered medio-lateral trunk dynamics during field-based walking in collegiate football athletes](https://doi.org/10.1016/j.gaitpost.2026.110709). *Gait & Posture*, 2026.
+3. **Zafar, A.**, Martens, G., et al. [Effects of head impact exposure on in-game heart rate dynamics in Canadian varsity football athletes](https://doi.org/10.1016/j.jsams.2026.05.001). *Journal of Science and Medicine in Sport*, 2026.
 
-*(Full list available on request)*
+[More publications, current manuscripts, and presentations](research.qmd).
+
+---
+
+# Selected Software & Translation
+
+- [**RIME**](https://neurocog-mobility.github.io/rime/) — Lead Developer and Co-Designer, 2026\
+  Open-source freezing-of-gait research software combining synchronized video and wearable data, clinical annotation, and interoperable model benchmarking.
+
+- [**Cerebra Sensing**](https://cerebrasensing.com/) — Co-Founder, 2024\
+  Co-founded a venture developing a non-invasive NIRS headset for traumatic brain injury assessment; contributed research strategy and successful funding and accelerator applications.
+
+- [**FeintLab**](https://feintlab.com/), Sanam Analytics — Lead ML Developer and Co-Designer, 2024\
+  Computer vision platform for soccer performance and scouting, deployed with professional academies and competitive teams in Saudi Arabia.
+
+- [**BreakAway**](https://www.sportperformanceanalytics.ca/) — Lead Developer and Data Scientist, 2019\
+  Real-time match and workload monitoring applications adopted by national teams from Sweden, Portugal, and Japan and professional clubs across Europe.
+
+---
+
+# Teaching & Supervision
+
+- **Co-Supervisor, Mohit Prashar** — York University, May 2025–May 2026\
+  Quantifying postural sway during static standing using a cervical-mounted inertial measurement unit.
+
+- **Math Support Instructor** — University of Toronto, Sep 2019–Sep 2021

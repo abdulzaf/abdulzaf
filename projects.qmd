@@ -1,160 +1,225 @@
 ---
 title: "Projects"
 page-layout: article
+include-after-body:
+  - text: |
+      <script src="assets/project-media.js" defer></script>
 ---
 
+::: {.projects-page}
+
 ## Computational Neuroscience
-::: {.grid}
 
-::: {.g-col-12 .g-col-md-6 .project-card}
-![DTI impacts](assets/neuro/dti_impacts.gif)
-**Quantitative Head-Injury Mapping**
-Using geometry-aware manifold learning to quantify the latent relationship between 3D head-impact exposure and white matter microstructural changes using joint multidimensional scaling and Wasserstein metrics
+::: {.project-grid}
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/dti-impacts.mp4" data-poster="assets/project-media/dti-impacts.jpg" aria-label="Quantitative Head-Injury Mapping animation"></video>
+<noscript><p><a href="assets/project-media/dti-impacts.mp4">Watch the Quantitative Head-Injury Mapping animation</a></p></noscript>
+
+### Quantitative Head-Injury Mapping
+
+Relating head-impact exposure to changes in brain white matter through geometric modelling and joint multidimensional scaling.
 :::
 
-::: {.g-col-12 .g-col-md-6 .project-card}
-![SNN](assets/neuro/snn.mp4)
-**Neuromorphic Motion Tracking**
-Implementing a spiking neural network (LIF) in Nengo to emulate the visual processing pathway, utilizing Kalman filters for optimal sensorimotor integration during a multiple object tracking task.
-:::
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/snn.mp4" data-poster="assets/project-media/snn.jpg" aria-label="Neuromorphic Motion Tracking animation"></video>
+<noscript><p><a href="assets/project-media/snn.mp4">Watch the Neuromorphic Motion Tracking animation</a></p></noscript>
 
-:::
+### Neuromorphic Motion Tracking
 
-## Wearable sensor analytics
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6 .project-card}
-![Gait analysis](assets/sport/gait.gif)
-**Bio-mechanical Signal Extraction**
-Decoding multi-directional kinematics and gait phase dynamics from torso-worn inertial sensors (IMU) in game.
-:::
-
-::: {.g-col-12 .g-col-md-6 .project-card}
-![HR model](assets/sport/hr_lti.gif)
-**Hybrid Physiological Modeling**
-Integrating Gradient Boosting (XGB) with Linear Time-Invariant (LTI) systems to model heart rate dynamics during high-intensity exertion.
+Modelling visual motion tracking with a spiking neural network and Kalman filtering for sensorimotor integration.
 :::
 
 :::
 
-## Mathematical modeling in sport
+## Wearable Sensor Analytics
 
-::: {.grid}
+::: {.project-grid}
 
-::: {.g-col-12 .g-col-md-3 .project-card}
-![Team movement patterns & algebraic braids](assets/sport/braid.gif)
-**Topological Dynamics**
-Quantifying team coordination and tactical behavior through the lens of algebraic braid theory.
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/gait.mp4" data-poster="assets/project-media/gait.jpg" aria-label="Biomechanical Signal Extraction animation"></video>
+<noscript><p><a href="assets/project-media/gait.mp4">Watch the Biomechanical Signal Extraction animation</a></p></noscript>
+
+### Biomechanical Signal Extraction
+
+Recovering gait phases and multidirectional movement from torso-worn inertial sensors during play.
 :::
 
-::: {.g-col-12 .g-col-md-3 .project-card}
-![Ball passing strategy & dynamic network analysis](assets/sport/hypernet.gif)
-**Hyper-network Analysis**
-Modeling multi-agent passing strategies using higher-order network science to identify hidden tactical structures.
-:::
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/hr-lti.mp4" data-poster="assets/project-media/hr-lti.jpg" aria-label="Hybrid Physiological Modelling animation"></video>
+<noscript><p><a href="assets/project-media/hr-lti.mp4">Watch the Hybrid Physiological Modelling animation</a></p></noscript>
 
-::: {.g-col-12 .g-col-md-3 .project-card}
-![Match tempo, movement intensity, & team flow](assets/sport/divwave.gif)
-**Vector Fields**
-Analyzing team "tempo" and spatial synchronization using divergence waves and spatiotemporal intensity metrics.
-:::
+### Hybrid Physiological Modelling
 
-::: {.g-col-12 .g-col-md-3 .project-card}
-![Sprint mechanics & limb coordination manifolds](assets/bio-mechanics/sprint-class.gif)
-**Coordination Manifolds**
-Extracting low-dimensional movement manifolds from high-dimensional kinematic data to classify elite sprint mechanics.
+Modelling heart-rate responses to physical effort by combining linear dynamical systems with gradient boosting.
 :::
 
 :::
 
-::: {.callout-note collapse="true" appearance="minimal"}
-## View Project Archives
+## Mathematical Modelling in Sport
 
-::: {.grid}
+::: {.project-grid}
 
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/braid.mp4" data-poster="assets/project-media/braid.jpg" aria-label="Topological Dynamics animation"></video>
+<noscript><p><a href="assets/project-media/braid.mp4">Watch the Topological Dynamics animation</a></p></noscript>
 
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Repeated sprint fatigue & running bio-mechanics](assets/bio-mechanics/sprints.gif)
-**Fatigue Dynamics**
-Repeated sprint fatigue & running biomechanics.
+### Topological Dynamics
+
+Describing team coordination and player interactions through algebraic braid theory.
 :::
 
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/hypernet.mp4" data-poster="assets/project-media/hypernet.jpg" aria-label="Hyper-network Analysis animation"></video>
+<noscript><p><a href="assets/project-media/hypernet.mp4">Watch the Hyper-network Analysis animation</a></p></noscript>
 
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Dynamic coupling of pupil diameter & gait](assets/neuro/pupil-gait.gif)
-**Pupil-Gait Coupling**
-Dynamic coupling of pupil diameter & gait.
+### Hyper-network Analysis
+
+Representing passing strategies and player relationships with higher-order networks.
 :::
 
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/divwave.mp4" data-poster="assets/project-media/divwave.jpg" aria-label="Vector Fields animation"></video>
+<noscript><p><a href="assets/project-media/divwave.mp4">Watch the Vector Fields animation</a></p></noscript>
 
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Dynamic coupling of pupil diameter & gait](/assets/sport/eyes.jpg)
-**Futsal Eye-tracking**
-Gaze behaviour in futsal & entropy.
+### Vector Fields
+
+Studying team tempo and spatial coordination through divergence waves and movement fields.
 :::
 
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Modeling attention maps during motion tracking](assets/neuro/neuro-vis.gif)
-**Attention Mapping**
-Modeling attention maps during motion tracking.
-:::
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/sprint-class.mp4" data-poster="assets/project-media/sprint-class.jpg" aria-label="Coordination Manifolds animation"></video>
+<noscript><p><a href="assets/project-media/sprint-class.mp4">Watch the Coordination Manifolds animation</a></p></noscript>
 
-::: {.g-col-12 .g-col-md-4 .project-card}
-![F-MRI scans during math problem solving](assets/neuro/fmri-math.gif)
-**Math Cognition**
-F-MRI scans during math problem solving.
-:::
+### Coordination Manifolds
 
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Adidas SmartBall & Kinect integration](assets/tech/Kick.gif)
-**SmartBall Integration**
-Synchronizing Adidas SmartBall sensor data with Kinect motion capture.
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Wireless EMG & Kinect integration](assets/tech/kinect_emg.gif)
-**EMG + MoCap**
-Real-time integration of wireless EMG signals with 3D skeletal tracking.
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Multi-Kinect system for gait analysis](assets/tech/Move1.gif)
-**Multi-Kinect Array**
-A custom multi-sensor system for wide-area clinical gait analysis.
-:::
-
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Markerless Body Scan](assets/tech/Scan.gif)
-**Markerless Scan**
-Markerless body volumetric scan & anthropometrics.
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Sprint Bot](assets/tech/Bot1.gif)
-**Sprint Bot**
-Autonomous bot for on-field sprint tracking and analysis.
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Tilings from geometric constructions](assets/comp-art/tile2.gif)
-**Geometric Tilings**
-Explorations in algorithmic pattern generation and symmetry.
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Fractals, aperiodicity, & Penrose tilings](assets/comp-art/penrose1.gif)
-**Aperiodic Fractals**
-Generating Penrose tilings and non-repeating geometric structures.
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-![Shape deformations & Escher tilings](assets/comp-art/escher.gif)
-**Escher Deformations**
-Recursive shape morphing based on M.C. Escher's tessellations.
+Characterizing sprint mechanics through low-dimensional representations of limb coordination.
 :::
 
 :::
 
+<details class="project-archive" id="project-archive">
+<summary>Archives</summary>
+
+::: {.project-grid}
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/sprints.mp4" data-poster="assets/project-media/sprints.jpg" aria-label="Fatigue Dynamics animation"></video>
+<noscript><p><a href="assets/project-media/sprints.mp4">Watch the Fatigue Dynamics animation</a></p></noscript>
+
+### Fatigue Dynamics
+
+Exploring changes in running biomechanics across repeated sprints.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/pupil-gait.mp4" data-poster="assets/project-media/pupil-gait.jpg" aria-label="Pupil-Gait Coupling animation"></video>
+<noscript><p><a href="assets/project-media/pupil-gait.mp4">Watch the Pupil-Gait Coupling animation</a></p></noscript>
+
+### Pupil-Gait Coupling
+
+Examining how pupil diameter and gait dynamics vary together.
+:::
+
+::: {.project-card}
+<img class="project-media" src="assets/sport/eyes.jpg" alt="Futsal player with tracking overlays" loading="lazy"/>
+
+### Futsal Eye-tracking
+
+Characterizing gaze behaviour and visual exploration in futsal using eye tracking and entropy.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/neuro-vis.mp4" data-poster="assets/project-media/neuro-vis.jpg" aria-label="Attention Mapping animation"></video>
+<noscript><p><a href="assets/project-media/neuro-vis.mp4">Watch the Attention Mapping animation</a></p></noscript>
+
+### Attention Mapping
+
+Modelling the distribution of visual attention during motion tracking.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/fmri-math.mp4" data-poster="assets/project-media/fmri-math.jpg" aria-label="Math Cognition animation"></video>
+<noscript><p><a href="assets/project-media/fmri-math.mp4">Watch the Math Cognition animation</a></p></noscript>
+
+### Math Cognition
+
+Examining brain activity during mathematical problem solving with functional MRI.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/kick.mp4" data-poster="assets/project-media/kick.jpg" aria-label="SmartBall Integration animation"></video>
+<noscript><p><a href="assets/project-media/kick.mp4">Watch the SmartBall Integration animation</a></p></noscript>
+
+### SmartBall Integration
+
+Synchronizing instrumented football data with Kinect motion capture.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/kinect-emg.mp4" data-poster="assets/project-media/kinect-emg.jpg" aria-label="EMG + MoCap animation"></video>
+<noscript><p><a href="assets/project-media/kinect-emg.mp4">Watch the EMG + MoCap animation</a></p></noscript>
+
+### EMG + MoCap
+
+Combining muscle activity with three-dimensional skeletal tracking in real time.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/move1.mp4" data-poster="assets/project-media/move1.jpg" aria-label="Multi-Kinect Array animation"></video>
+<noscript><p><a href="assets/project-media/move1.mp4">Watch the Multi-Kinect Array animation</a></p></noscript>
+
+### Multi-Kinect Array
+
+Extending clinical gait analysis across a wider capture area using multiple synchronized sensors.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/scan.mp4" data-poster="assets/project-media/scan.jpg" aria-label="Markerless Body Scan animation"></video>
+<noscript><p><a href="assets/project-media/scan.mp4">Watch the Markerless Body Scan animation</a></p></noscript>
+
+### Markerless Body Scan
+
+Estimating body shape, volume, and anthropometric measurements without markers.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/bot1.mp4" data-poster="assets/project-media/bot1.jpg" aria-label="Sprint Bot animation"></video>
+<noscript><p><a href="assets/project-media/bot1.mp4">Watch the Sprint Bot animation</a></p></noscript>
+
+### Sprint Bot
+
+Developing an autonomous platform for on-field sprint tracking and analysis.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/tile2.mp4" data-poster="assets/project-media/tile2.jpg" aria-label="Geometric Tilings animation"></video>
+<noscript><p><a href="assets/project-media/tile2.mp4">Watch the Geometric Tilings animation</a></p></noscript>
+
+### Geometric Tilings
+
+Exploring symmetry and geometric construction through algorithmic patterns.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/penrose1.mp4" data-poster="assets/project-media/penrose1.jpg" aria-label="Aperiodic Fractals animation"></video>
+<noscript><p><a href="assets/project-media/penrose1.mp4">Watch the Aperiodic Fractals animation</a></p></noscript>
+
+### Aperiodic Fractals
+
+Exploring Penrose tilings and non-repeating geometric structures.
+:::
+
+::: {.project-card}
+<video class="project-media" controls loop muted playsinline preload="none" data-src="assets/project-media/escher.mp4" data-poster="assets/project-media/escher.jpg" aria-label="Escher Deformations animation"></video>
+<noscript><p><a href="assets/project-media/escher.mp4">Watch the Escher Deformations animation</a></p></noscript>
+
+### Escher Deformations
+
+Transforming tessellations through recursive shape deformations.
+:::
+
+:::
+
+</details>
 :::

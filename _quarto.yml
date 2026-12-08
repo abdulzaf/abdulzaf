@@ -1,8 +1,14 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!*_backup.qmd"
   resources:
     - CNAME
+    - assets/project-media/
+    - assets/project-media.js
+    - "!**/*_backup.html"
 
 website:
   title: "Abdullah Zafar"

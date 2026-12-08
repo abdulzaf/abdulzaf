@@ -1,0 +1,182 @@
+[
+  {
+    "source": "assets/neuro/dti_impacts.gif",
+    "video": "assets/project-media/dti-impacts.mp4",
+    "poster": "assets/project-media/dti-impacts.jpg",
+    "original_bytes": 1681744,
+    "video_bytes": 322929,
+    "poster_bytes": 18717,
+    "duration": 4.5
+  },
+  {
+    "source": "assets/neuro/snn.mp4",
+    "video": "assets/project-media/snn.mp4",
+    "poster": "assets/project-media/snn.jpg",
+    "original_bytes": 7252206,
+    "video_bytes": 3307147,
+    "poster_bytes": 27064,
+    "duration": 60.000363
+  },
+  {
+    "source": "assets/sport/gait.gif",
+    "video": "assets/project-media/gait.mp4",
+    "poster": "assets/project-media/gait.jpg",
+    "original_bytes": 374297,
+    "video_bytes": 105216,
+    "poster_bytes": 28975,
+    "duration": 17.2
+  },
+  {
+    "source": "assets/sport/hr_lti.gif",
+    "video": "assets/project-media/hr-lti.mp4",
+    "poster": "assets/project-media/hr-lti.jpg",
+    "original_bytes": 162513,
+    "video_bytes": 53548,
+    "poster_bytes": 42006,
+    "duration": 6.0
+  },
+  {
+    "source": "assets/sport/braid.gif",
+    "video": "assets/project-media/braid.mp4",
+    "poster": "assets/project-media/braid.jpg",
+    "original_bytes": 19398241,
+    "video_bytes": 2820437,
+    "poster_bytes": 55549,
+    "duration": 20.63
+  },
+  {
+    "source": "assets/sport/hypernet.gif",
+    "video": "assets/project-media/hypernet.mp4",
+    "poster": "assets/project-media/hypernet.jpg",
+    "original_bytes": 5799305,
+    "video_bytes": 1104362,
+    "poster_bytes": 28020,
+    "duration": 12.4
+  },
+  {
+    "source": "assets/sport/divwave.gif",
+    "video": "assets/project-media/divwave.mp4",
+    "poster": "assets/project-media/divwave.jpg",
+    "original_bytes": 6170837,
+    "video_bytes": 1763471,
+    "poster_bytes": 63708,
+    "duration": 12.33
+  },
+  {
+    "source": "assets/bio-mechanics/sprint-class.gif",
+    "video": "assets/project-media/sprint-class.mp4",
+    "poster": "assets/project-media/sprint-class.jpg",
+    "original_bytes": 2587507,
+    "video_bytes": 389207,
+    "poster_bytes": 30225,
+    "duration": 8.6
+  },
+  {
+    "source": "assets/bio-mechanics/sprints.gif",
+    "video": "assets/project-media/sprints.mp4",
+    "poster": "assets/project-media/sprints.jpg",
+    "original_bytes": 9071866,
+    "video_bytes": 957593,
+    "poster_bytes": 84576,
+    "duration": 13.87
+  },
+  {
+    "source": "assets/neuro/pupil-gait.gif",
+    "video": "assets/project-media/pupil-gait.mp4",
+    "poster": "assets/project-media/pupil-gait.jpg",
+    "original_bytes": 2991847,
+    "video_bytes": 444034,
+    "poster_bytes": 53587,
+    "duration": 6.9
+  },
+  {
+    "source": "assets/neuro/neuro-vis.gif",
+    "video": "assets/project-media/neuro-vis.mp4",
+    "poster": "assets/project-media/neuro-vis.jpg",
+    "original_bytes": 4876950,
+    "video_bytes": 442894,
+    "poster_bytes": 26442,
+    "duration": 6.5
+  },
+  {
+    "source": "assets/neuro/fmri-math.gif",
+    "video": "assets/project-media/fmri-math.mp4",
+    "poster": "assets/project-media/fmri-math.jpg",
+    "original_bytes": 5838399,
+    "video_bytes": 777671,
+    "poster_bytes": 73530,
+    "duration": 14.35
+  },
+  {
+    "source": "assets/tech/Kick.gif",
+    "video": "assets/project-media/kick.mp4",
+    "poster": "assets/project-media/kick.jpg",
+    "original_bytes": 11629768,
+    "video_bytes": 866574,
+    "poster_bytes": 42823,
+    "duration": 8.76
+  },
+  {
+    "source": "assets/tech/kinect_emg.gif",
+    "video": "assets/project-media/kinect-emg.mp4",
+    "poster": "assets/project-media/kinect-emg.jpg",
+    "original_bytes": 13505946,
+    "video_bytes": 1107376,
+    "poster_bytes": 69226,
+    "duration": 8.24
+  },
+  {
+    "source": "assets/tech/Move1.gif",
+    "video": "assets/project-media/move1.mp4",
+    "poster": "assets/project-media/move1.jpg",
+    "original_bytes": 5149538,
+    "video_bytes": 423291,
+    "poster_bytes": 38319,
+    "duration": 4.44
+  },
+  {
+    "source": "assets/tech/Scan.gif",
+    "video": "assets/project-media/scan.mp4",
+    "poster": "assets/project-media/scan.jpg",
+    "original_bytes": 14713328,
+    "video_bytes": 1289078,
+    "poster_bytes": 35636,
+    "duration": 10.84
+  },
+  {
+    "source": "assets/tech/Bot1.gif",
+    "video": "assets/project-media/bot1.mp4",
+    "poster": "assets/project-media/bot1.jpg",
+    "original_bytes": 11750301,
+    "video_bytes": 846219,
+    "poster_bytes": 14866,
+    "duration": 10.08
+  },
+  {
+    "source": "assets/comp-art/tile2.gif",
+    "video": "assets/project-media/tile2.mp4",
+    "poster": "assets/project-media/tile2.jpg",
+    "original_bytes": 11275841,
+    "video_bytes": 1205531,
+    "poster_bytes": 50233,
+    "duration": 9.55
+  },
+  {
+    "source": "assets/comp-art/penrose1.gif",
+    "video": "assets/project-media/penrose1.mp4",
+    "poster": "assets/project-media/penrose1.jpg",
+    "original_bytes": 5295752,
+    "video_bytes": 496737,
+    "poster_bytes": 57203,
+    "duration": 10.1
+  },
+  {
+    "source": "assets/comp-art/escher.gif",
+    "video": "assets/project-media/escher.mp4",
+    "poster": "assets/project-media/escher.jpg",
+    "original_bytes": 6193353,
+    "video_bytes": 702347,
+    "poster_bytes": 75126,
+    "duration": 4.32
+  }
+]
