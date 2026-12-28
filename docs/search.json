@@ -7,32 +7,25 @@
     "text": "Sport\n\n\n\n\n\nFree-kick Trainer\n\n\n\n\n\n\nAthletic Barcodes"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "\nExploring the intersection of mathematical and biological structure.\n",
     "section": "",
-    "text": "Watch the Quantitative Head-Injury Mapping animation\n\n\n\n\nRelating head-impact exposure to changes in brain white matter through geometric modelling and joint multidimensional scaling.\n\n\n\n\n\n\n\nWatch the Neuromorphic Motion Tracking animation\n\n\n\n\nModelling visual motion tracking with a spiking neural network and Kalman filtering for sensorimotor integration.\n\n\n\n\n\n\n\n\n\n\n\n\nWatch the Biomechanical Signal Extraction animation\n\n\n\n\nRecovering gait phases and multidirectional movement from torso-worn inertial sensors during play.\n\n\n\n\n\n\n\nWatch the Hybrid Physiological Modelling animation\n\n\n\n\nModelling heart-rate responses to physical effort by combining linear dynamical systems with gradient boosting.\n\n\n\n\n\n\n\n\n\n\n\n\nWatch the Topological Dynamics animation\n\n\n\n\nDescribing team coordination and player interactions through algebraic braid theory.\n\n\n\n\n\n\n\nWatch the Hyper-network Analysis animation\n\n\n\n\nRepresenting passing strategies and player relationships with higher-order networks.\n\n\n\n\n\n\n\nWatch the Vector Fields animation\n\n\n\n\nStudying team tempo and spatial coordination through divergence waves and movement fields.\n\n\n\n\n\n\n\nWatch the Coordination Manifolds animation\n\n\n\n\nCharacterizing sprint mechanics through low-dimensional representations of limb coordination.\n\n\n\n\n\nArchives\n\n\n\n\n\n\n\nWatch the Fatigue Dynamics animation\n\n\n\n\nExploring changes in running biomechanics across repeated sprints.\n\n\n\n\n\n\n\nWatch the Pupil-Gait Coupling animation\n\n\n\n\nExamining how pupil diameter and gait dynamics vary together.\n\n\n\n\n\n\nCharacterizing gaze behaviour and visual exploration in futsal using eye tracking and entropy.\n\n\n\n\n\n\n\nWatch the Attention Mapping animation\n\n\n\n\nModelling the distribution of visual attention during motion tracking.\n\n\n\n\n\n\n\nWatch the Math Cognition animation\n\n\n\n\nExamining brain activity during mathematical problem solving with functional MRI.\n\n\n\n\n\n\n\nWatch the SmartBall Integration animation\n\n\n\n\nSynchronizing instrumented football data with Kinect motion capture.\n\n\n\n\n\n\n\nWatch the EMG + MoCap animation\n\n\n\n\nCombining muscle activity with three-dimensional skeletal tracking in real time.\n\n\n\n\n\n\n\nWatch the Multi-Kinect Array animation\n\n\n\n\nExtending clinical gait analysis across a wider capture area using multiple synchronized sensors.\n\n\n\n\n\n\n\nWatch the Markerless Body Scan animation\n\n\n\n\nEstimating body shape, volume, and anthropometric measurements without markers.\n\n\n\n\n\n\n\nWatch the Sprint Bot animation\n\n\n\n\nDeveloping an autonomous platform for on-field sprint tracking and analysis.\n\n\n\n\n\n\n\nWatch the Geometric Tilings animation\n\n\n\n\nExploring symmetry and geometric construction through algorithmic patterns.\n\n\n\n\n\n\n\nWatch the Aperiodic Fractals animation\n\n\n\n\nExploring Penrose tilings and non-repeating geometric structures.\n\n\n\n\n\n\n\nWatch the Escher Deformations animation\n\n\n\n\nTransforming tessellations through recursive shape deformations."
+    "text": "Research CV\n\n\n\n\nPhD Researcher · Université de Montréal\nData and Machine Learning Systems Developer · University of Waterloo\nabdullah.zafar@umontreal.ca"
   },
   {
-    "objectID": "projects.html#computational-neuroscience",
-    "href": "projects.html#computational-neuroscience",
-    "title": "Projects",
-    "section": "",
-    "text": "Watch the Quantitative Head-Injury Mapping animation\n\n\n\n\nRelating head-impact exposure to changes in brain white matter through geometric modelling and joint multidimensional scaling.\n\n\n\n\n\n\n\nWatch the Neuromorphic Motion Tracking animation\n\n\n\n\nModelling visual motion tracking with a spiking neural network and Kalman filtering for sensorimotor integration."
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "\nExploring the intersection of mathematical and biological structure.\n",
+    "section": "Projects",
+    "text": "Projects\n\n\n\n\n\n\nWatch the Quantitative Head-Injury Mapping animation\n\n\n\nQuantitative Head-Injury Mapping\nRelating head-impact exposure to changes in brain white matter through geometric modelling and joint multidimensional scaling.\n\n\n\n\n\n\n\nWatch the Neuromorphic Motion Tracking animation\n\n\n\nNeuromorphic Motion Tracking\nModelling visual motion tracking with a spiking neural network and Kalman filtering for sensorimotor integration.\n\n\n\n\n\n\n\nWatch the Biomechanical Signal Extraction animation\n\n\n\nBiomechanical Signal Extraction\nRecovering gait phases and multidirectional movement from torso-worn inertial sensors during play.\n\n\n\n\n\n\n\nWatch the Hybrid Physiological Modelling animation\n\n\n\nHybrid Physiological Modelling\nModelling heart-rate responses to physical effort by combining linear dynamical systems with gradient boosting.\n\n\n\n\n\n\n\nWatch the Topological Dynamics animation\n\n\n\nTopological Dynamics\nDescribing team coordination and player interactions through algebraic braid theory.\n\n\n\n\n\n\n\nWatch the Hyper-network Analysis animation\n\n\n\nHyper-network Analysis\nRepresenting passing strategies and player relationships with higher-order networks.\n\n\n\n\n\n\n\nWatch the Vector Fields animation\n\n\n\nVector Fields\nStudying team tempo and spatial coordination through divergence waves and movement fields.\n\n\n\n\n\n\n\nWatch the Coordination Manifolds animation\n\n\n\nCoordination Manifolds\nCharacterizing sprint mechanics through low-dimensional representations of limb coordination.\n\n\n\n\n\n\n\nWatch the Fatigue Dynamics animation\n\n\n\nFatigue Dynamics\nExploring changes in running biomechanics across repeated sprints.\n\n\n\n\n\n\n\nWatch the Pupil-Gait Coupling animation\n\n\n\nPupil-Gait Coupling\nExamining how pupil diameter and gait dynamics vary together.\n\n\n\n\n\n\n\nWatch the Attention Mapping animation\n\n\n\nAttention Mapping\nModelling the distribution of visual attention during motion tracking.\n\n\n\n\n\n\n\nWatch the Math Cognition animation\n\n\n\nMath Cognition\nExamining brain activity during mathematical problem solving with functional MRI.\n\n\n\n\n\n\n\nWatch the SmartBall Integration animation\n\n\n\nSmartBall Integration\nSynchronizing instrumented football data with Kinect motion capture.\n\n\n\n\n\n\n\nWatch the EMG + MoCap animation\n\n\n\nEMG + MoCap\nCombining muscle activity with three-dimensional skeletal tracking in real time.\n\n\n\n\n\n\n\nWatch the Multi-Kinect Array animation\n\n\n\nMulti-Kinect Array\nExtending clinical gait analysis across a wider capture area using multiple synchronized sensors.\n\n\n\n\n\n\n\nWatch the Markerless Body Scan animation\n\n\n\nMarkerless Body Scan\nEstimating body shape, volume, and anthropometric measurements without markers.\n\n\n\n\n\n\n\nWatch the Sprint Bot animation\n\n\n\nSprint Bot\nDeveloping an autonomous platform for on-field sprint tracking and analysis.\n\n\n\n\n\n\n\nWatch the Geometric Tilings animation\n\n\n\nGeometric Tilings\nExploring symmetry and geometric construction through algorithmic patterns.\n\n\n\n\n\n\n\nWatch the Aperiodic Fractals animation\n\n\n\nAperiodic Fractals\nExploring Penrose tilings and non-repeating geometric structures.\n\n\n\n\n\n\n\nWatch the Escher Deformations animation\n\n\n\nEscher Deformations\nTransforming tessellations through recursive shape deformations."
   },
   {
-    "objectID": "projects.html#wearable-sensor-analytics",
-    "href": "projects.html#wearable-sensor-analytics",
-    "title": "Projects",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Watch the Biomechanical Signal Extraction animation\n\n\n\n\nRecovering gait phases and multidirectional movement from torso-worn inertial sensors during play.\n\n\n\n\n\n\n\nWatch the Hybrid Physiological Modelling animation\n\n\n\n\nModelling heart-rate responses to physical effort by combining linear dynamical systems with gradient boosting."
-  },
-  {
-    "objectID": "projects.html#mathematical-modelling-in-sport",
-    "href": "projects.html#mathematical-modelling-in-sport",
-    "title": "Projects",
-    "section": "",
-    "text": "Watch the Topological Dynamics animation\n\n\n\n\nDescribing team coordination and player interactions through algebraic braid theory.\n\n\n\n\n\n\n\nWatch the Hyper-network Analysis animation\n\n\n\n\nRepresenting passing strategies and player relationships with higher-order networks.\n\n\n\n\n\n\n\nWatch the Vector Fields animation\n\n\n\n\nStudying team tempo and spatial coordination through divergence waves and movement fields.\n\n\n\n\n\n\n\nWatch the Coordination Manifolds animation\n\n\n\n\nCharacterizing sprint mechanics through low-dimensional representations of limb coordination.\n\n\n\n\n\nArchives\n\n\n\n\n\n\n\nWatch the Fatigue Dynamics animation\n\n\n\n\nExploring changes in running biomechanics across repeated sprints.\n\n\n\n\n\n\n\nWatch the Pupil-Gait Coupling animation\n\n\n\n\nExamining how pupil diameter and gait dynamics vary together.\n\n\n\n\n\n\nCharacterizing gaze behaviour and visual exploration in futsal using eye tracking and entropy.\n\n\n\n\n\n\n\nWatch the Attention Mapping animation\n\n\n\n\nModelling the distribution of visual attention during motion tracking.\n\n\n\n\n\n\n\nWatch the Math Cognition animation\n\n\n\n\nExamining brain activity during mathematical problem solving with functional MRI.\n\n\n\n\n\n\n\nWatch the SmartBall Integration animation\n\n\n\n\nSynchronizing instrumented football data with Kinect motion capture.\n\n\n\n\n\n\n\nWatch the EMG + MoCap animation\n\n\n\n\nCombining muscle activity with three-dimensional skeletal tracking in real time.\n\n\n\n\n\n\n\nWatch the Multi-Kinect Array animation\n\n\n\n\nExtending clinical gait analysis across a wider capture area using multiple synchronized sensors.\n\n\n\n\n\n\n\nWatch the Markerless Body Scan animation\n\n\n\n\nEstimating body shape, volume, and anthropometric measurements without markers.\n\n\n\n\n\n\n\nWatch the Sprint Bot animation\n\n\n\n\nDeveloping an autonomous platform for on-field sprint tracking and analysis.\n\n\n\n\n\n\n\nWatch the Geometric Tilings animation\n\n\n\n\nExploring symmetry and geometric construction through algorithmic patterns.\n\n\n\n\n\n\n\nWatch the Aperiodic Fractals animation\n\n\n\n\nExploring Penrose tilings and non-repeating geometric structures.\n\n\n\n\n\n\n\nWatch the Escher Deformations animation\n\n\n\n\nTransforming tessellations through recursive shape deformations."
+    "text": "About this site"
   },
   {
     "objectID": "cv.html",
@@ -54,20 +47,6 @@
     "title": "Curriculum Vitae",
     "section": "",
     "text": "Data Analytics Coordinator, Computational Biomechanics and Digital Health — University of Toronto\nSep 2021–Jan 2026\nDeveloping gait-event detection, multimodal data fusion, and mobile assessment tools for clinical biomechanics.\nLead ML Developer, Computer Vision and Sports Analytics — Sanam Analytics\nSep 2024–Sep 2025\nDeveloping player-tracking and performance models for soccer scouting and evaluation.\nLead Data Scientist, Mathematical Modelling and Sports Analytics — Sport Performance Analytics Inc.\nJul 2018–Sep 2025\nApplying vector fields, hyper-networks, and computational topology to team and player dynamics, alongside software development for clubs and national teams.\nGraduate Researcher, Computational Neuroscience and Human Performance — University of Waterloo\nSep 2021–Sep 2023\nInvestigating visual attention and eye movements during motion tracking in high-performance athletes."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "\nExploring the intersection of mathematical and biological structure.\n",
-    "section": "",
-    "text": "Exploring the intersection of mathematical and biological structure.\n\n\nResearch Projects CV\n\n\n\n\n\n\n\nPhD Researcher · Université de Montréal\nData and Machine Learning Systems Developer · University of Waterloo\nabdullah.zafar@umontreal.ca"
   },
   {
     "objectID": "research.html",

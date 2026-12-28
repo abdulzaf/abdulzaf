@@ -1,4 +1,34 @@
 (() => {
+  const tooltips = [];
+  for (const card of document.querySelectorAll(".project-card")) {
+    const media = card.querySelector(".project-media");
+    card.tabIndex = 0;
+    const tooltip = new bootstrap.Tooltip(card, {
+      title: media.title,
+      trigger: "hover focus click",
+      placement: "bottom",
+      container: "body",
+      customClass: "project-tooltip",
+      animation: false,
+    });
+    media.removeAttribute("title");
+    card.addEventListener("show.bs.tooltip", () => {
+      tooltips.forEach((other) => {
+        if (other !== tooltip) other.hide();
+      });
+    });
+    tooltips.push(tooltip);
+  }
+
+  document.addEventListener("pointerdown", (event) => {
+    if (!event.target.closest(".project-card, .project-tooltip")) {
+      tooltips.forEach((tooltip) => tooltip.hide());
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") tooltips.forEach((tooltip) => tooltip.hide());
+  });
+
   const videos = [...document.querySelectorAll(".project-card video[data-src]")];
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const visible = new Set();
