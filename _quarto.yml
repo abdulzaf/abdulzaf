@@ -24,5 +24,7 @@ website:
 format:
   html:
     theme:
-      light: cosmo
+      light:
+        - united
+        - monochrome.scss
     css: styles.css

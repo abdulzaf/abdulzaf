@@ -13,7 +13,7 @@ include-after-body:
 
 <h1>Exploring the intersection of mathematical and biological structure.</h1>
 
-<nav class="home-links" aria-label="Explore my work">
+<nav class="d-flex flex-wrap gap-3 mb-3" aria-label="Explore my work">
 [Research](research.qmd)
 [CV](cv.qmd)
 </nav>
